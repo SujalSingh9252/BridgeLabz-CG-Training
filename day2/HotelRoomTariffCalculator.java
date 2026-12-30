@@ -25,11 +25,11 @@ public class HotelRoomTariffCalculator {
         }
 
         if (peak.equalsIgnoreCase("Yes")) {
-            rate = rate + (rate * 25 / 100);
+            rate = rate + (rate * 25 / 100); //main logic
         }
 
         if (weekend.equalsIgnoreCase("Yes")) {
-            rate = rate + 500;
+            rate = rate + 500;  
         }
 
         if (breakfast.equalsIgnoreCase("Yes")) {
